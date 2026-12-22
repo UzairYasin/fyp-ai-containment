@@ -1,0 +1,30 @@
+# Secrets: never commit
+.env
+.env.*
+*.pem
+*credentials*
+.aws/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+.next/
+
+# Claude Code personal settings
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Raw logs (keep in S3, not git)
+data/raw/
